@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+גלו מדוע אלפי לקוחות בוחרים ב־Ohana Drive להשכרת רכב ללא עמלות נסתרות. מחירים שקופים, רכבים מטופחים ושירות אישי מהלב. הזמינו עכשיו ותרגישו את ההבדל!
+
+### פתרונות השכרה
+https://example.com/rental-solutions
+מחפשים חבילת השכרת רכב שמתאימה בדיוק לצרכים שלכם? Ohana Drive מציעה פתרונות גמישים לפרטיים ועסקים, ללא הפתעות במחיר. גלו את החבילה המושלמת עבורכם!
+
+### אודות Ohana Drive
+https://example.com/about
+Ohana Drive נולדה מתוך אמונה שהשכרת רכב צריכה להיות שקופה, אישית ואמינה. הכירו את הצוות המשפחתי שמעמיד אתכם במרכז, מרגע קבלת המפתח ועד החזרתו. זה לא עסק — זו משפחה.
+
+### צור קשר
+https://example.com/contact
+יש לכם שאלה, צורך בהצעת מחיר או רוצים להזמין רכב עכשיו? צוות Ohana Drive זמין עבורכם לכל פנייה בכל ערוץ שתבחרו. השכרת רכב ללא עמלות נסתרות מתחילה בשיחה אחת פשוטה!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
